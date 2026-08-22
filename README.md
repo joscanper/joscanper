@@ -4,7 +4,7 @@ Graphics/Gameplay engineer and/or Tech-Artist, passionate about using tech to cr
 ### ⭐ Main Quests
 - 🎮 Ex-Senior Gameplay/Rendering Engineer @ Keywords Studios, The Multiplayer Group
 - 🚓 Ex-Technical Artist @ Electronic Arts, Criterion (Battlefield 2042, Need for Speed Unbound)
-- 🦎 Ex-Gameplay/Graphics Programmer @ Playtonic Games (Yooka Laylee and the Impossible Lair)
+- 🦎 Ex-Lead Engineer/Graphics Programmer @ Playtonic Games (Yooka Laylee and the Impossible Lair)
 
 ### ⚡Side Quests
 - 👨‍💼 Founder @ [RetroGig](https://www.retrogig.com) working on tools, templates and games
@@ -16,8 +16,8 @@ Graphics/Gameplay engineer and/or Tech-Artist, passionate about using tech to cr
 
 ### 🙋‍♂️ More About Me
 - 🌴 I'm Spanish, from the Canary Islands
-- 👨‍💻 You can take a look at my portfolio and my background by visiting my website [josuecp.com](https://josuecp.com)
-- 📫 You can contact me via any electronic mailing system at **josuecp88@gmail.com**
+- 👨‍💻 You can take a look at my portfolio and my background at my website **https://josuecp.com**
+- 📫 You can contact me at **josuecp88@gmail.com**
 
 ---
 
