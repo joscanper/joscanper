@@ -1,4 +1,4 @@
-## Hi there, I'm Josue 👋
+## Hi there, I'm Josué 👋
 Graphics/Gameplay engineer and Tech-Artist, passionate about using tech to create beautful things.
 
 ### ⭐ Main Quests
@@ -17,7 +17,7 @@ Graphics/Gameplay engineer and Tech-Artist, passionate about using tech to creat
 ### 🙋‍♂️ More About Me
 - 🌴 I'm Spanish, from the Canary Islands
 - 👨‍💻 More info about my portfolio and background at my website **https://josuecp.com**
-
+- 🎨 I love painting, drawing, 3d modeling and all things related 
 ---
 
 <!-- Social Icons -->
