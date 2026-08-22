@@ -1,5 +1,5 @@
-## Hi there, I'm Josue Candela  👋
-Graphics/Gameplay engineer and/or Tech-Artist, passionate about using tech to create beautful things.
+## Hi there, I'm Josue 👋
+Graphics/Gameplay engineer and Tech-Artist, passionate about using tech to create beautful things.
 
 ### ⭐ Main Quests
 - 🎮 Ex-Senior Gameplay/Rendering Engineer @ Keywords Studios, The Multiplayer Group
