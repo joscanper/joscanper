@@ -16,8 +16,7 @@ Graphics/Gameplay engineer and/or Tech-Artist, passionate about using tech to cr
 
 ### 🙋‍♂️ More About Me
 - 🌴 I'm Spanish, from the Canary Islands
-- 👨‍💻 You can take a look at my portfolio and my background at my website **https://josuecp.com**
-- 📫 You can contact me at **josuecp88@gmail.com**
+- 👨‍💻 More info about my portfolio and background at my website **https://josuecp.com**
 
 ---
 
@@ -33,7 +32,13 @@ Graphics/Gameplay engineer and/or Tech-Artist, passionate about using tech to cr
     <!-- YouTube -->
     <td>
       <a href="https://www.youtube.com/channel/UC2o2JBQKCfB-998uFs0cx_Q" target="_blank">
-        <img src="https://s.magecdn.com/social/tc-youtube.svg" alt="YouTube social link (@Gyvr)" height="64" width="64" />
+        <img src="https://s.magecdn.com/social/tc-youtube.svg" alt="YouTube social link" height="64" width="64" />
+      </a>
+    </td>
+     <!-- Email -->
+    <td>
+      <a href="mailto:josuecp88@gmail.com" target="_blank">
+        <img src="https://s.magecdn.com/social/tc-mail.svg" alt="Email link" height="64" width="64" />
       </a>
     </td>
   </tr></table>
